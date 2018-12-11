@@ -15,7 +15,7 @@
 
 Deadline: 24.12.2018 14:00 MSK
 
-Points:
+Points (6 maximum):
 
 * (1) Project Documentation (Issues + Wiki)
 * (2) Working Status - application must work
