@@ -21,7 +21,6 @@ Points (6 maximum):
 * (2) Working Status - application must work
 * (1) UI Design
 * (1) User Scenario
-* (1) Use of DB
+* (1) Use of DB - Mock data must be present
 * (1) Smart(-ish) algorithm
-
 
